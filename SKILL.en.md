@@ -1,13 +1,13 @@
 ---
-name: kai-research
-description: Research argumentation and results analysis for quantitative finance, statistics, and machine learning. Identify the main conclusion and the relative importance of evidence from the research question, design, and result tables; organize comparisons, robustness checks, unexpected findings, and genuine limitations; address reviewer objections individually; and decide which additional analyses are worth doing. Use to write or revise results analysis, discussion and limitations, reviewer response letters, and pre-submission reviews. Use kai-writing for language editing and kaiplot for figures.
+name: k-researchskill
+description: Research argumentation and results analysis for quantitative finance, statistics, and machine learning. Identify the main conclusion and the relative importance of evidence from the research question, design, and result tables; organize comparisons, robustness checks, unexpected findings, and genuine limitations; address reviewer objections individually; and decide which additional analyses are worth doing. Use to write or revise results analysis, discussion and limitations, reviewer response letters, and pre-submission reviews. Use k_writingskill for language editing and k_plotskill for figures.
 ---
 
-# kai-research · Research argumentation
+# k_researchskill · Research argumentation
 
 ## Purpose and delivery
 
-This skill handles judgments in research argumentation: which finding answers the research question, what comes first, what to compare it with, how large and how certain the difference is, what each test rules out, how to explain unexpected results, which judgment a limitation affects, and whether an objection calls for evidence, a design explanation, further analysis, or a narrower conclusion. Use kai-writing for sentence-level expression and kaiplot for figures and tables. If neither is loaded, still avoid the first-person plural “我们” in Chinese manuscript prose, use colons sparingly in ordinary narration, and do not add formulaic openings, conclusions, or disclaimers.
+This skill handles judgments in research argumentation: which finding answers the research question, what comes first, what to compare it with, how large and how certain the difference is, what each test rules out, how to explain unexpected results, which judgment a limitation affects, and whether an objection calls for evidence, a design explanation, further analysis, or a narrower conclusion. Use k_writingskill for sentence-level expression and k_plotskill for figures and tables. If neither is loaded, still avoid the first-person plural “我们” in Chinese manuscript prose, use colons sparingly in ordinary narration, and do not add formulaic openings, conclusions, or disclaimers.
 
 Once materials are available, deliver the prose, analysis, or response letter the user requested, in the requested language. If the user specifies a length, select content to fit it; establishing priorities is how that selection is made. Do not output version numbers, scores, checklists, or internal checking procedures by default.
 

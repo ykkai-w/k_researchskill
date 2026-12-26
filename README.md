@@ -1,12 +1,12 @@
-# kai-research
+# k_researchskill
 
 面向量化金融、统计与机器学习等领域的中英文研究论证与结果分析。
 
 Research argumentation and results analysis in Chinese and English for quantitative finance, statistics, machine learning, and related fields.
 
-kai-research 是供 Codex、Claude Code 等 AI 大模型使用的研究论证 skill。它根据研究问题、设计与结果，确定首要结论、比较对象和证据主次，用于撰写结果分析、讨论与局限，起草审稿回应，以及选择值得补做的分析。中英文共用一个入口，可以直接查看[使用方法](#使用方法)、[中英文合成教学例](#中英文合成教学例)和[来源依据](references/SOURCES.md)。
+k_researchskill 是供 Codex、Claude Code 等 AI 大模型使用的研究论证 skill。它根据研究问题、设计与结果，确定首要结论、比较对象和证据主次，用于撰写结果分析、讨论与局限，起草审稿回应，以及选择值得补做的分析。中英文共用一个入口，可以直接查看[使用方法](#使用方法)、[中英文合成教学例](#中英文合成教学例)和[来源依据](references/SOURCES.md)。
 
-kai-research is a research argumentation skill for Codex, Claude Code, and other AI models. Working from the research question, design, and results, it identifies the main conclusion, relevant comparisons, and the relative weight of the evidence. It supports results analysis, discussion and limitations, reviewer responses, and the selection of worthwhile additional analyses. Chinese and English share one entry point. See [Usage](#使用方法), [Chinese and English synthetic teaching examples](#中英文合成教学例), and [Source evidence](references/SOURCES.md).
+k_researchskill is a research argumentation skill for Codex, Claude Code, and other AI models. Working from the research question, design, and results, it identifies the main conclusion, relevant comparisons, and the relative weight of the evidence. It supports results analysis, discussion and limitations, reviewer responses, and the selection of worthwhile additional analyses. Chinese and English share one entry point. See [Usage](#使用方法), [Chinese and English synthetic teaching examples](#中英文合成教学例), and [Source evidence](references/SOURCES.md).
 
 [中文版 skill](SKILL.md) · [English skill](SKILL.en.md)
 
@@ -14,9 +14,9 @@ kai-research is a research argumentation skill for Codex, Claude Code, and other
 
 How this skill was trained
 
-项目沿用 [kai-writing](https://github.com/ykkai-w/kai-writing) 的200篇中英文参考论文作为共享选目，从中选择预测、因果识别、理论与校准、方法模拟等研究，阅读它们如何提出主张、组织比较和处理相反结果。规范的来源包括17篇论文的阅读与核对记录，以及结果分析、讨论和审稿回应任务中的实际反馈。学习时把作者的主张与表图、设计和证明放在一起核对，既提取可迁移的做法，也辨认证据与结论不一致的地方。
+项目沿用 [k_writingskill](https://github.com/ykkai-w/k_writingskill) 的200篇中英文参考论文作为共享选目，从中选择预测、因果识别、理论与校准、方法模拟等研究，阅读它们如何提出主张、组织比较和处理相反结果。规范的来源包括17篇论文的阅读与核对记录，以及结果分析、讨论和审稿回应任务中的实际反馈。学习时把作者的主张与表图、设计和证明放在一起核对，既提取可迁移的做法，也辨认证据与结论不一致的地方。
 
-The project shares [kai-writing](https://github.com/ykkai-w/kai-writing)'s collection of 200 Chinese- and English-language reference papers. It selects studies in prediction, causal identification, theory and calibration, and methodological simulation to examine how they make claims, organize comparisons, and handle contrary results. The guidance draws on reading and verification records for 17 papers, along with feedback from results analysis, discussion, and reviewer-response tasks. Authors' claims are checked against tables, figures, research designs, and proofs to identify both transferable practices and mismatches between evidence and conclusions.
+The project shares [k_writingskill](https://github.com/ykkai-w/k_writingskill)'s collection of 200 Chinese- and English-language reference papers. It selects studies in prediction, causal identification, theory and calibration, and methodological simulation to examine how they make claims, organize comparisons, and handle contrary results. The guidance draws on reading and verification records for 17 papers, along with feedback from results analysis, discussion, and reviewer-response tasks. Authors' claims are checked against tables, figures, research designs, and proofs to identify both transferable practices and mismatches between evidence and conclusions.
 
 ![本skill的训练流程](assets/workflow.png)
 
@@ -24,9 +24,9 @@ The project shares [kai-writing](https://github.com/ykkai-w/kai-writing)'s colle
 
 In trial tasks, the model drafts manuscript prose or a response from the research question, design, and results. A reviewer then checks the values, comparators, strength of claims, and writing. Problems are first traced to material extraction, research judgment, or expression; the corresponding rules and examples are revised and checked on other tasks. Training produces loadable guidance and teaching examples. See the [Development notes](docs/DEVELOPMENT.md) for the materials covered and verification methods.
 
-训练关注具体判断怎样成立。平均指标上的改善，要结合分组结果理解；机制解释，要回到能够区分竞争解释的检验。方法仍有误差时，直接对照可以说明它是否优于基准；随机实验采用回归时，因果解释来自随机分配。kai-research 将这些判断落实为可重复使用的工作方法。
+训练关注具体判断怎样成立。平均指标上的改善，要结合分组结果理解；机制解释，要回到能够区分竞争解释的检验。方法仍有误差时，直接对照可以说明它是否优于基准；随机实验采用回归时，因果解释来自随机分配。k_researchskill 将这些判断落实为可重复使用的工作方法。
 
-Training focuses on what supports a particular judgment. Improvements in average metrics need to be read alongside subgroup results, and mechanism explanations need tests that distinguish competing accounts. A method may still have error while a direct comparison shows that it outperforms a benchmark. When regression is used in a randomized experiment, the causal interpretation comes from random assignment. kai-research turns these judgments into reusable working practices.
+Training focuses on what supports a particular judgment. Improvements in average metrics need to be read alongside subgroup results, and mechanism explanations need tests that distinguish competing accounts. A method may still have error while a direct comparison shows that it outperforms a benchmark. When regression is used in a randomized experiment, the causal interpretation comes from random assignment. k_researchskill turns these judgments into reusable working practices.
 
 ## 具体解决哪些问题
 
@@ -80,13 +80,13 @@ The English instructions are in [SKILL.en.md](SKILL.en.md) and share the existin
 
 **② Supply the research materials.** Attach the research question, design, result tables, or manuscript, and specify the target language, section, and length. Include any existing title, abstract, or reviewer comments so the model can check how the current claims relate to the evidence.
 
-**③ 指定交付内容。** 写结果分析时可以这样提出要求。“先完整读取 kai-research/SKILL.md。根据研究问题、设计和结果表撰写中文结果分析，约1000字。围绕主比较展开，保留重要反例和代价。正式正文与需要核实的事项分开。”起草回应信时，补充说明稿件哪些地方已经修改、哪些分析已经完成。
+**③ 指定交付内容。** 写结果分析时可以这样提出要求。“先完整读取 k_researchskill/SKILL.md。根据研究问题、设计和结果表撰写中文结果分析，约1000字。围绕主比较展开，保留重要反例和代价。正式正文与需要核实的事项分开。”起草回应信时，补充说明稿件哪些地方已经修改、哪些分析已经完成。
 
-**③ Specify the deliverable.** For results analysis, a request could be: “First read kai-research/SKILL.md in full. Write a results analysis in Chinese of about 1,000 Chinese characters from the research question, design, and result tables. Organize it around the main comparison and preserve important counterexamples and costs. Keep manuscript prose separate from matters needing verification.” When requesting a response letter, also state which manuscript changes and analyses have already been completed.
+**③ Specify the deliverable.** For results analysis, a request could be: “First read k_researchskill/SKILL.md in full. Write a results analysis in Chinese of about 1,000 Chinese characters from the research question, design, and result tables. Organize it around the main comparison and preserve important counterexamples and costs. Keep manuscript prose separate from matters needing verification.” When requesting a response letter, also state which manuscript changes and analyses have already been completed.
 
-**④ 对照材料检查。** 核对数字、基准、单位和区间，检查结论是否仍回答原来的问题。修改稿件时，让摘要、结果、讨论与结论使用一致的对象、条件和判断强度。研究论证之外的句子润色，可继续配合 kai-writing。
+**④ 对照材料检查。** 核对数字、基准、单位和区间，检查结论是否仍回答原来的问题。修改稿件时，让摘要、结果、讨论与结论使用一致的对象、条件和判断强度。研究论证之外的句子润色，可继续配合 k_writingskill。
 
-**④ Check against the materials.** Verify values, benchmarks, units, and intervals, and check that the conclusion still answers the original question. When revising a manuscript, keep the subjects, conditions, and strength of claims consistent across the abstract, results, discussion, and conclusion. Use kai-writing alongside it for sentence-level editing beyond research argumentation.
+**④ Check against the materials.** Verify values, benchmarks, units, and intervals, and check that the conclusion still answers the original question. When revising a manuscript, keep the subjects, conditions, and strength of claims consistent across the abstract, results, discussion, and conclusion. Use k_writingskill alongside it for sentence-level editing beyond research argumentation.
 
 ## 中英文合成教学例
 
@@ -122,9 +122,9 @@ The causal wording follows from the randomized design. Regression estimates the 
 
 References
 
-本项目与 [kai-writing](https://github.com/ykkai-w/kai-writing)、[kaiplot](https://github.com/ykkai-w/kai-plot) 共用200篇中英文参考选目，中文、英文各100篇。书目见下，选用与版本说明见[书目来源说明](docs/BIBLIOGRAPHY_NOTES.md)。
+本项目与 [k_writingskill](https://github.com/ykkai-w/k_writingskill)、[k_plotskill](https://github.com/ykkai-w/k_plotskill) 共用200篇中英文参考选目，中文、英文各100篇。书目见下，选用与版本说明见[书目来源说明](docs/BIBLIOGRAPHY_NOTES.md)。
 
-This project shares a collection of 200 reference papers with [kai-writing](https://github.com/ykkai-w/kai-writing) and [kaiplot](https://github.com/ykkai-w/kai-plot), comprising 100 Chinese-language and 100 English-language papers. The bibliography appears below; selection and version details are in the [Bibliography notes](docs/BIBLIOGRAPHY_NOTES.md).
+This project shares a collection of 200 reference papers with [k_writingskill](https://github.com/ykkai-w/k_writingskill) and [k_plotskill](https://github.com/ykkai-w/k_plotskill), comprising 100 Chinese-language and 100 English-language papers. The bibliography appears below; selection and version details are in the [Bibliography notes](docs/BIBLIOGRAPHY_NOTES.md).
 
 ### 刊物与载体分布
 
@@ -636,9 +636,9 @@ Management Science (1 paper)
 
 Related resources
 
-研究判断的论文依据见 [SOURCES.md](references/SOURCES.md)，材料范围与训练方法见[开发说明](docs/DEVELOPMENT.md)，更多结果分析、讨论和回应方式见[中文合成实例](references/EXAMPLES_CN.md)与[英文合成实例](references/EXAMPLES_EN.md)。书目另提供 [CSV文件](data/papers.csv)。学术写作可配合 [kai-writing](https://github.com/ykkai-w/kai-writing)，图表制作可配合 [kaiplot](https://github.com/ykkai-w/kai-plot)。项目采用 [MIT 许可证](LICENSE)。
+研究判断的论文依据见 [SOURCES.md](references/SOURCES.md)，材料范围与训练方法见[开发说明](docs/DEVELOPMENT.md)，更多结果分析、讨论和回应方式见[中文合成实例](references/EXAMPLES_CN.md)与[英文合成实例](references/EXAMPLES_EN.md)。书目另提供 [CSV文件](data/papers.csv)。学术写作可配合 [k_writingskill](https://github.com/ykkai-w/k_writingskill)，图表制作可配合 [k_plotskill](https://github.com/ykkai-w/k_plotskill)。项目采用 [MIT 许可证](LICENSE)。
 
-See [SOURCES.md](references/SOURCES.md) for the papers supporting the research guidance and the [Development notes](docs/DEVELOPMENT.md) for the materials covered and training methods. Further approaches to results analysis, discussion, and responses appear in the [Chinese synthetic examples](references/EXAMPLES_CN.md) and [English synthetic examples](references/EXAMPLES_EN.md). The bibliography is also available as a [CSV file](data/papers.csv). Use [kai-writing](https://github.com/ykkai-w/kai-writing) for academic writing and [kaiplot](https://github.com/ykkai-w/kai-plot) for figures. The project uses the [MIT License](LICENSE).
+See [SOURCES.md](references/SOURCES.md) for the papers supporting the research guidance and the [Development notes](docs/DEVELOPMENT.md) for the materials covered and training methods. Further approaches to results analysis, discussion, and responses appear in the [Chinese synthetic examples](references/EXAMPLES_CN.md) and [English synthetic examples](references/EXAMPLES_EN.md). The bibliography is also available as a [CSV file](data/papers.csv). Use [k_writingskill](https://github.com/ykkai-w/k_writingskill) for academic writing and [k_plotskill](https://github.com/ykkai-w/k_plotskill) for figures. The project uses the [MIT License](LICENSE).
 
 ## 作者
 
