@@ -1,6 +1,6 @@
 ---
 name: k-researchskill
-description: Research argumentation and results analysis for quantitative finance, statistics, and machine learning. Identify the main conclusion and the relative importance of evidence from the research question, design, and result tables; organize comparisons, robustness checks, unexpected findings, and genuine limitations; address reviewer objections individually; and decide which additional analyses are worth doing. Use to write or revise results analysis, discussion and limitations, reviewer response letters, and pre-submission reviews. Use k_writingskill for language editing and k_plotskill for figures.
+description: Analyze research results and develop arguments in Chinese and English. Identify the main conclusion and the relative importance of evidence from the research question, design, and result tables; organize comparisons, robustness checks, unexpected findings, and genuine limitations; address reviewer objections individually; and decide which additional analyses are worth doing. Use to write or revise results analysis, discussion and limitations, reviewer response letters, and pre-submission reviews. Use k_writingskill for language editing and k_plotskill for figures.
 ---
 
 # k_researchskill · Research argumentation

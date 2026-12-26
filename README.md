@@ -1,12 +1,12 @@
 # k_researchskill
 
-面向量化金融、统计与机器学习等领域的中英文研究论证与结果分析。
+k_researchskill 是一个中英文研究论证与结果分析 skill。它根据研究问题、研究设计和结果表，分析哪些结论有证据支持、哪些还需要补充检验。也可以用它起草论文的讨论部分和审稿回复。
 
-Research argumentation and results analysis in Chinese and English for quantitative finance, statistics, machine learning, and related fields.
+k_researchskill is a skill for interpreting research results and developing arguments in Chinese and English. It uses the research question, study design, and results tables to assess which conclusions the evidence supports and which need further testing. It can also draft discussion sections and responses to reviewers.
 
-k_researchskill 是供 Codex、Claude Code 等 AI 大模型使用的研究论证 skill。它根据研究问题、设计与结果，确定首要结论、比较对象和证据主次，用于撰写结果分析、讨论与局限，起草审稿回应，以及选择值得补做的分析。中英文共用一个入口，可以直接查看[使用方法](#使用方法)、[中英文合成教学例](#中英文合成教学例)和[来源依据](references/SOURCES.md)。
+[使用方法](#使用方法) · [中英文合成教学例](#中英文合成教学例) · [来源依据](references/SOURCES.md)
 
-k_researchskill is a research argumentation skill for Codex, Claude Code, and other AI models. Working from the research question, design, and results, it identifies the main conclusion, relevant comparisons, and the relative weight of the evidence. It supports results analysis, discussion and limitations, reviewer responses, and the selection of worthwhile additional analyses. Chinese and English share one entry point. See [Usage](#使用方法), [Chinese and English synthetic teaching examples](#中英文合成教学例), and [Source evidence](references/SOURCES.md).
+[Usage](#使用方法) · [Chinese and English synthetic teaching examples](#中英文合成教学例) · [Source evidence](references/SOURCES.md)
 
 [中文版 skill](SKILL.md) · [English skill](SKILL.en.md)
 
@@ -640,10 +640,6 @@ Related resources
 
 See [SOURCES.md](references/SOURCES.md) for the papers supporting the research guidance and the [Development notes](docs/DEVELOPMENT.md) for the materials covered and training methods. Further approaches to results analysis, discussion, and responses appear in the [Chinese synthetic examples](references/EXAMPLES_CN.md) and [English synthetic examples](references/EXAMPLES_EN.md). The bibliography is also available as a [CSV file](data/papers.csv). Use [k_writingskill](https://github.com/ykkai-w/k_writingskill) for academic writing and [k_plotskill](https://github.com/ykkai-w/k_plotskill) for figures. The project uses the [MIT License](LICENSE).
 
-## 作者
+## 作者 / Author
 
-Author
-
-[Kai](https://github.com/ykkai-w)，CAU，金融学与数据科学在读。联系邮箱 [ykai.w@outlook.com](mailto:ykai.w@outlook.com)，其他项目见 [GitHub](https://github.com/ykkai-w) 和 [DMR-ML](https://dmrml.cn)。
-
-[Kai](https://github.com/ykkai-w), studying Finance and Data Science at CAU. Contact [ykai.w@outlook.com](mailto:ykai.w@outlook.com); other projects are on [GitHub](https://github.com/ykkai-w) and [DMR-ML](https://dmrml.cn).
+Kai · [ykai.w@outlook.com](mailto:ykai.w@outlook.com) · [GitHub](https://github.com/ykkai-w) · [DMR-ML](https://dmrml.cn)
